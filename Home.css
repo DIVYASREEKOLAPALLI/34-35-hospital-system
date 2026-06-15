@@ -1,0 +1,14 @@
+.card-parent{
+    display: flex;
+    boarder: 1px solid black;
+    padding:5%;
+    gap: 20px;
+    border-radius: 10px;
+    
+}
+
+.card-child{
+    border: 1px solid black;
+    padding:20px;
+    border-radius:10px;
+}
